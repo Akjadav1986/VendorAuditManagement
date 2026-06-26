@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f7fb;
+  color: #172033;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #172033, #35415d);
+  border-radius: 22px;
+  color: white;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+}
+
+.hero p {
+  margin: 0;
+  color: #d7def0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #e7e9f2;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.vendors-panel {
+  padding: 18px;
+  align-self: start;
+}
+
+.details-panel {
+  padding: 20px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.panel-header h2,
+.findings-header h3,
+.mini-form h3,
+.finding-form h3 {
+  margin: 0;
+}
+
+.panel-header span,
+.findings-header span {
+  color: #647084;
+  font-size: 14px;
+}
+
+.vendor-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.vendor-card {
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #e6e9f2;
+  background: #fbfcff;
+  border-radius: 14px;
+}
+
+.vendor-card.active {
+  border-color: #3b5bdb;
+  box-shadow: inset 4px 0 0 #3b5bdb;
+}
+
+.vendor-card strong,
+.vendor-card span,
+.vendor-card small {
+  display: block;
+}
+
+.vendor-card span {
+  margin: 4px 0;
+  color: #46546c;
+}
+
+.vendor-card small {
+  color: #7a8497;
+}
+
+.mini-form,
+.finding-form {
+  display: grid;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f6;
+}
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid #d8deeb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: white;
+  color: #172033;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  background: #e9edfa;
+  color: #253252;
+}
+
+button.primary,
+form button[type="submit"] {
+  background: #3b5bdb;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.summary-card {
+  border: 1px solid #e4e8f0;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 18px;
+  background: #fbfcff;
+}
+
+.summary-card.risk-high {
+  background: #fff6f6;
+  border-color: #ffd2d2;
+}
+
+.summary-card.risk-medium {
+  background: #fffaf0;
+  border-color: #ffe1a6;
+}
+
+.summary-card.risk-low {
+  background: #f2fbf5;
+  border-color: #bfe8c9;
+}
+
+.risk-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.risk-row h3 {
+  margin: 0;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.findings-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0 12px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #edf0f6;
+  vertical-align: top;
+}
+
+th {
+  color: #647084;
+  font-size: 13px;
+}
+
+.pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  background: #edf0f6;
+}
+
+.severity-critical,
+.severity-high {
+  color: #b42318;
+  background: #fee4e2;
+}
+
+.severity-medium {
+  color: #b54708;
+  background: #fef0c7;
+}
+
+.severity-low {
+  color: #027a48;
+  background: #d1fadf;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.error {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: #b42318;
+  background: #fee4e2;
+}
+
+@media (max-width: 900px) {
+  .layout,
+  .summary-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
